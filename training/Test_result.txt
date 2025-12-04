@@ -1,0 +1,17 @@
+====== CHECK RESULT ======
+Number 0: 950/980 correct (96.94%)
+Number 1: 1097/1135 correct (96.65%)
+Number 2: 876/1032 correct (84.88%)
+Number 3: 861/1010 correct (85.25%)
+Number 4: 721/982 correct (73.42%)
+Number 5: 725/892 correct (81.28%)
+Number 6: 931/958 correct (97.18%)
+Number 7: 913/1028 correct (88.81%)
+Number 8: 738/974 correct (75.77%)
+Number 9: 888/1009 correct (88.01%)
+
+Final result: 8700/10000 (87.00%)
+
+
+ 
+
